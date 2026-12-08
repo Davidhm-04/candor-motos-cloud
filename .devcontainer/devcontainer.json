@@ -1,0 +1,17 @@
+{
+  "name": "Candor Motos · entorno cloud",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": { "version": "22" }
+  },
+  "forwardPorts": [8080, 8787, 5000],
+  "portsAttributes": {
+    "8080": { "label": "Web estática (reto 02)", "onAutoForward": "notify" },
+    "8787": { "label": "Worker local (wrangler dev)" },
+    "5000": { "label": "API Flask local (reto 06)" }
+  },
+  "postCreateCommand": "pip install -r reto06-render/requirements.txt && npm install -g wrangler",
+  "customizations": {
+    "vscode": { "extensions": ["ms-python.python", "humao.rest-client"] }
+  }
+}
