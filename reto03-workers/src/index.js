@@ -12,7 +12,7 @@
 //   GET /api/abierto      -> ¿está abierto ahora? (lo calcula el backend)
 // =============================================================
 
-const VERSION = "1.0.0"; // <- súbela (1.1.0) cuando modifiques la respuesta
+const VERSION = "1.1.0"; // <- súbela (1.1.0) cuando modifiques la respuesta
 
 const TALLER = {
   nombre: "Candor Motos",
@@ -20,6 +20,7 @@ const TALLER = {
   ciudad: "Rota (Cádiz)",
   telefono: "600 000 000",
   email: "citas@candormotos.example",
+  whatsapp: "600 000 000",
   ficticia: true
 };
 
