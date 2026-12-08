@@ -1,0 +1,7 @@
+# Cabeceras HTTP de seguridad que Cloudflare Pages añade a todas las respuestas.
+# (GitHub Pages ignora este archivo; no da error.)
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()

@@ -1,0 +1,109 @@
+/* ==========================================================
+   Candor Motos · estilos propios de la aplicación (reto 07)
+   Se carga DESPUÉS de estilos.css (la hoja de la web del reto 01)
+   ========================================================== */
+
+.hero--compacto { padding: 3.5rem 0 2.5rem; }
+.cargando { color: var(--gris); font-style: italic; }
+.opcional { font-weight: 400; color: var(--gris); font-size: .85rem; }
+
+/* --- Formularios --- */
+.formulario-y-resultado { display: grid; grid-template-columns: 1.3fr 1fr; gap: 2.5rem; align-items: start; margin-top: 1.5rem; }
+.formulario { background: var(--blanco); border-radius: var(--radio); padding: 1.8rem; box-shadow: var(--sombra); display: grid; gap: 1.1rem; }
+.formulario--compacto { padding: 1.4rem; margin-top: 1rem; }
+.fila-campos { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.campo { display: grid; gap: .35rem; border: 0; padding: 0; margin: 0; min-width: 0; }
+.campo label, .campo legend { font-weight: 600; font-size: .92rem; padding: 0; margin-bottom: .35rem; }
+.campo input, .campo select, .campo textarea {
+  font: inherit; padding: .7rem .85rem; border: 1.5px solid var(--gris-claro); border-radius: 10px;
+  background: var(--blanco); color: var(--noche); width: 100%;
+}
+.campo input:focus, .campo select:focus, .campo textarea:focus { outline: none; border-color: var(--naranja); box-shadow: 0 0 0 3px rgba(242,107,29,.18); }
+.casilla { display: flex; gap: .5rem; align-items: center; font-size: .95rem; }
+.formulario .boton { justify-self: start; }
+.formulario .boton:disabled { opacity: .6; cursor: wait; transform: none; }
+
+/* --- Franjas horarias --- */
+.franjas { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: .6rem; }
+.franja {
+  font: inherit; font-weight: 700; padding: .6rem .4rem; border-radius: 10px; cursor: pointer;
+  border: 1.5px solid var(--gris-claro); background: var(--blanco); color: var(--noche); display: grid; gap: .1rem;
+}
+.franja small { font-weight: 500; font-size: .75rem; color: var(--gris); }
+.franja:hover:not(:disabled) { border-color: var(--naranja); }
+.franja[aria-pressed="true"] { background: var(--naranja); border-color: var(--naranja); color: var(--blanco); }
+.franja[aria-pressed="true"] small { color: var(--blanco); }
+.franja:disabled { opacity: .45; cursor: not-allowed; text-decoration: line-through; }
+
+/* --- Alertas y confirmaciones --- */
+.alerta { border-radius: 10px; padding: .9rem 1.1rem; font-size: .95rem; }
+.alerta p { margin: 0; }
+.alerta ul { margin: .4rem 0 0; padding-left: 1.2rem; }
+.alerta--error { background: #fdecec; color: #8a1f1f; border: 1px solid #f5c2c2; }
+.alerta--aviso { background: #fff6e6; color: #7a4a00; border: 1px solid #ffdca3; }
+.confirmacion { background: var(--noche); color: var(--blanco); border-radius: var(--radio); padding: 2rem; box-shadow: var(--sombra); }
+.confirmacion .etiqueta { color: #ffb385; }
+.confirmacion__codigo { font-size: 2.4rem; font-weight: 800; letter-spacing: .04em; color: var(--naranja); margin: .2rem 0 .6rem; font-variant-numeric: tabular-nums; }
+.confirmacion .nota { color: #b7c0cc; }
+
+/* --- Consulta de cita: barra de progreso --- */
+.consulta { background: var(--blanco); border: 1px solid var(--gris-claro); border-radius: var(--radio); padding: 1.6rem; box-shadow: var(--sombra); }
+.progreso { list-style: none; padding: 0; margin: 1.2rem 0 0; display: grid; gap: .55rem; }
+.progreso li { display: flex; align-items: center; gap: .7rem; color: var(--gris); }
+.progreso li::before { content: ""; width: 14px; height: 14px; border-radius: 50%; border: 2px solid var(--gris-claro); flex: none; }
+.progreso li.hecho { color: var(--noche); }
+.progreso li.hecho::before { background: var(--verde); border-color: var(--verde); }
+.progreso li.actual { color: var(--noche); font-weight: 700; }
+.progreso li.actual::before { background: var(--naranja); border-color: var(--naranja); box-shadow: 0 0 0 4px rgba(242,107,29,.2); }
+.insignia { display: inline-block; padding: .3rem .8rem; border-radius: 999px; font-weight: 700; font-size: .85rem; }
+.insignia--cancelada { background: #fdecec; color: var(--rojo); }
+
+/* --- Panel del taller --- */
+.panel-cuerpo { background: var(--crema); min-height: 100vh; }
+.logo__sub { font-size: .9rem; color: var(--gris); font-weight: 500; }
+.enlace-volver { text-decoration: none; font-weight: 600; color: var(--gris); }
+.enlace-volver:hover { color: var(--naranja); }
+.caja-login { max-width: 440px; }
+.seccion--panel { padding-top: 2.5rem; }
+.panel-cabecera { display: flex; justify-content: space-between; align-items: flex-end; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.5rem; }
+.panel-cabecera h1 { font-size: 2rem; margin: 0; }
+
+.kpis { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1rem; margin-bottom: 1.5rem; }
+.kpi { background: var(--blanco); border-radius: var(--radio); padding: 1.1rem 1.2rem; box-shadow: var(--sombra); }
+.kpi strong { display: block; font-size: 1.9rem; color: var(--naranja); line-height: 1.1; }
+.kpi span { font-size: .85rem; color: var(--gris); }
+
+.filtros { display: grid; grid-template-columns: 170px 190px 1fr auto; gap: 1rem; align-items: end; background: var(--blanco); padding: 1.1rem; border-radius: var(--radio); box-shadow: var(--sombra); margin-bottom: 1rem; }
+.filtros__botones { display: flex; gap: .5rem; }
+
+.tabla-envoltorio { overflow-x: auto; background: var(--blanco); border-radius: var(--radio); box-shadow: var(--sombra); }
+.tabla-citas { width: 100%; border-collapse: collapse; font-size: .92rem; min-width: 900px; }
+.tabla-citas th { text-align: left; font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; color: var(--gris); padding: .9rem 1rem; border-bottom: 2px solid var(--gris-claro); }
+.tabla-citas td { padding: .85rem 1rem; border-bottom: 1px solid var(--gris-claro); vertical-align: top; }
+.tabla-citas tr:hover td { background: #fcfbf9; }
+.tabla-citas small { color: var(--gris); }
+.tabla-citas code { font-size: .85rem; background: var(--crema); padding: .15rem .4rem; border-radius: 6px; }
+.tabla-citas .descripcion { max-width: 240px; }
+.nota-taller { display: block; margin-top: .3rem; color: var(--naranja-oscuro) !important; }
+.enlace-tel { color: var(--gris); font-size: .85rem; }
+.vacio { text-align: center; color: var(--gris); padding: 2rem !important; }
+
+.estado { font: inherit; font-size: .85rem; font-weight: 700; border-radius: 999px; padding: .35rem .7rem; border: 1.5px solid transparent; cursor: pointer; }
+.estado--pendiente  { background: #fff6e6; color: #8a5300; }
+.estado--confirmada { background: #e8f1fd; color: #1c4f96; }
+.estado--en_taller  { background: #f1e9fd; color: #5b2a9e; }
+.estado--lista      { background: #e7f6ee; color: #17703d; }
+.estado--entregada  { background: #eceff3; color: #3c4653; }
+.estado--cancelada  { background: #fdecec; color: #8a1f1f; }
+
+@media (max-width: 960px) {
+  .kpis { grid-template-columns: repeat(2, 1fr); }
+  .filtros { grid-template-columns: 1fr 1fr; }
+  .filtros .campo--ancho, .filtros__botones { grid-column: 1 / -1; }
+}
+@media (max-width: 860px) {
+  .formulario-y-resultado { grid-template-columns: 1fr; }
+}
+@media (max-width: 520px) {
+  .fila-campos { grid-template-columns: 1fr; }
+}

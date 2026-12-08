@@ -1,0 +1,18 @@
+# Configuración del Worker de la aplicación final (reto 07)
+name = "candor-motos-citas-app"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+# Logs persistentes visibles en el panel de Cloudflare (Workers Logs, incluido en el plan gratuito)
+[observability]
+enabled = true
+
+# Base de datos D1. Crea la base con:  npx wrangler d1 create candor-motos-app
+# y pega aquí el database_id que te devuelve.
+[[d1_databases]]
+binding = "DB"
+database_name = "candor-motos-app"
+database_id = "PEGA-AQUI-EL-DATABASE-ID"
+
+# El token del panel del taller NO va aquí (sería visible en GitHub).
+# Se guarda como secreto con:  npx wrangler secret put ADMIN_TOKEN

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pide cita · Candor Motos, taller de motos en Rota</title>
+  <meta name="description" content="Reserva cita en Candor Motos (Rota) y consulta el estado de tu moto en tiempo real. Empresa ficticia de un proyecto educativo.">
+  <meta name="theme-color" content="#0f1b2d">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor cabecera__fila">
+      <a href="#inicio" class="logo" aria-label="Candor Motos, inicio">
+        <img src="img/logo.svg" alt="" width="40" height="40">
+        <span>Candor<strong>Motos</strong></span>
+      </a>
+      <button class="menu-boton" id="menuBoton" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="menu" id="menu">
+        <a href="#servicios">Servicios</a>
+        <a href="#consultar">Mi cita</a>
+        <a href="panel.html">Área taller</a>
+        <a href="#reservar" class="boton boton--pequeno">Pedir cita</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero hero--compacto" id="inicio">
+      <div class="contenedor hero__fila">
+        <div class="hero__texto">
+          <p class="etiqueta">Taller de motos · Rota (Cádiz)</p>
+          <h1>Reserva tu cita online en un minuto.</h1>
+          <p class="hero__sub">Elige servicio, día y hora. Te damos un localizador para seguir el estado de tu moto desde el móvil.</p>
+          <div class="hero__acciones">
+            <a href="#reservar" class="boton">Pedir cita</a>
+            <a href="#consultar" class="boton boton--fantasma">Consultar mi cita</a>
+          </div>
+        </div>
+        <div class="hero__imagen" aria-hidden="true">
+          <img src="img/moto.svg" alt="" width="420" height="300">
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion" id="servicios">
+      <div class="contenedor">
+        <p class="etiqueta">Servicios</p>
+        <h2>Lo que hacemos por tu moto</h2>
+        <p class="seccion__intro">Precios orientativos de mano de obra con IVA. Catálogo leído en directo de la base de datos.</p>
+        <div class="tarjetas" id="listaServicios" aria-live="polite">
+          <p class="cargando">Cargando servicios…</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion seccion--clara" id="reservar">
+      <div class="contenedor">
+        <p class="etiqueta">Pedir cita</p>
+        <h2>Reserva tu hueco</h2>
+        <div class="formulario-y-resultado">
+          <form id="formCita" class="formulario" novalidate>
+            <div class="campo">
+              <label for="servicio">Servicio</label>
+              <select id="servicio" name="servicio" required><option value="">Cargando…</option></select>
+            </div>
+            <div class="fila-campos">
+              <div class="campo">
+                <label for="fecha">Día</label>
+                <input type="date" id="fecha" name="fecha" required>
+              </div>
+            </div>
+            <fieldset class="campo">
+              <legend>Hora</legend>
+              <div id="franjas" class="franjas" aria-live="polite"><p class="nota">Elige primero un día.</p></div>
+            </fieldset>
+            <div class="fila-campos">
+              <div class="campo">
+                <label for="cliente">Nombre</label>
+                <input id="cliente" name="cliente" autocomplete="name" maxlength="80" required>
+              </div>
+              <div class="campo">
+                <label for="telefono">Teléfono</label>
+                <input id="telefono" name="telefono" type="tel" autocomplete="tel" inputmode="tel" placeholder="600 123 456" required>
+              </div>
+            </div>
+            <div class="campo">
+              <label for="email">Email <span class="opcional">(opcional)</span></label>
+              <input id="email" name="email" type="email" autocomplete="email">
+            </div>
+            <div class="fila-campos">
+              <div class="campo">
+                <label for="modelo">Marca y modelo</label>
+                <input id="modelo" name="modelo" placeholder="Ej. Honda PCX 125" maxlength="60" required>
+              </div>
+              <div class="campo">
+                <label for="matricula">Matrícula</label>
+                <input id="matricula" name="matricula" placeholder="1234ABC" maxlength="10" autocapitalize="characters" required>
+              </div>
+            </div>
+            <div class="campo">
+              <label for="descripcion">¿Qué le pasa? <span class="opcional">(opcional)</span></label>
+              <textarea id="descripcion" name="descripcion" rows="3" maxlength="500"></textarea>
+            </div>
+            <p class="nota">Usamos tus datos solo para gestionar la cita. (Empresa ficticia: no introduzcas datos reales.)</p>
+            <button type="submit" class="boton">Reservar cita</button>
+          </form>
+          <div id="resultadoCita" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion" id="consultar">
+      <div class="contenedor dos-columnas">
+        <div>
+          <p class="etiqueta">Mi cita</p>
+          <h2>¿Cómo va mi moto?</h2>
+          <p>Introduce el localizador que te dimos al reservar y la matrícula.</p>
+          <form id="formConsulta" class="formulario formulario--compacto">
+            <div class="campo">
+              <label for="codigo">Localizador</label>
+              <input id="codigo" name="codigo" placeholder="CM-XXXXX" required autocapitalize="characters">
+            </div>
+            <div class="campo">
+              <label for="matriculaConsulta">Matrícula</label>
+              <input id="matriculaConsulta" name="matricula" placeholder="1234ABC" required autocapitalize="characters">
+            </div>
+            <button type="submit" class="boton">Consultar</button>
+          </form>
+        </div>
+        <div id="resultadoConsulta" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="seccion seccion--clara" id="presupuesto" hidden>
+      <div class="contenedor dos-columnas">
+        <div>
+          <p class="etiqueta">Presupuesto orientativo</p>
+          <h2>¿Cuánto me costará?</h2>
+          <p>Calculado por nuestro servicio de presupuestos (API Python). El precio depende del servicio y de la cilindrada.</p>
+          <form id="formPresupuesto" class="formulario formulario--compacto">
+            <div class="campo">
+              <label for="servicioPresupuesto">Servicio</label>
+              <select id="servicioPresupuesto" name="servicio" required>
+                <option value="REV">Revisión y mantenimiento</option>
+                <option value="ACE">Cambio de aceite y filtros</option>
+                <option value="FRE">Frenos</option>
+                <option value="NEU">Neumáticos</option>
+                <option value="ITV">Pre-ITV</option>
+                <option value="C49">Ciclomotores 49 cc</option>
+              </select>
+            </div>
+            <div class="campo">
+              <label for="cilindrada">Cilindrada (cc)</label>
+              <input id="cilindrada" name="cilindrada" type="number" min="49" max="2500" value="125" required>
+            </div>
+            <label class="casilla"><input type="checkbox" name="urgente"> La necesito urgente (+15 %)</label>
+            <button type="submit" class="boton">Calcular</button>
+          </form>
+        </div>
+        <div id="resultadoPresupuesto" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie__fila">
+      <p>© <span id="anio">2026</span> Candor Motos · Empresa ficticia · Proyecto de Digitalización 1.º DAM</p>
+      <p>Lun–Vie 9:00–14:00 y 17:00–20:30 · Sáb 10:00–13:30</p>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/comun.js"></script>
+  <script src="js/inicio.js"></script>
+</body>
+</html>

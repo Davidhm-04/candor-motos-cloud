@@ -1,0 +1,16 @@
+{
+  "name": "candor-motos-citas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reto 04 · API de citas de Candor Motos con Cloudflare D1",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:schema": "wrangler d1 execute candor-motos-db --remote --file=sql/schema.sql",
+    "db:seed": "wrangler d1 execute candor-motos-db --remote --file=sql/seed.sql"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

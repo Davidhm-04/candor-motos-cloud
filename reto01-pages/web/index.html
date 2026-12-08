@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Candor Motos · Taller de motos y ciclomotores en Rota</title>
+  <meta name="description" content="Taller de motos y ciclomotores en Rota (Cádiz). Mantenimiento, pre-ITV, frenos, neumáticos y diagnosis. Empresa ficticia de un proyecto educativo.">
+  <meta name="theme-color" content="#0f1b2d">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <!-- VERSION DE LA WEB: cambia este valor al redesplegar (reto 01, «después») -->
+  <div class="aviso" id="aviso">
+    <p>🛠️ Abrimos de lunes a sábado · Pide tu cita por teléfono o email</p>
+  </div>
+
+  <header class="cabecera">
+    <div class="contenedor cabecera__fila">
+      <a href="#inicio" class="logo" aria-label="Candor Motos, inicio">
+        <img src="img/logo.svg" alt="" width="40" height="40">
+        <span>Candor<strong>Motos</strong></span>
+      </a>
+      <button class="menu-boton" id="menuBoton" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="menu" id="menu">
+        <a href="#servicios">Servicios</a>
+        <a href="#como-trabajamos">Cómo trabajamos</a>
+        <a href="#horario">Horario</a>
+        <a href="#contacto" class="boton boton--pequeno">Pedir cita</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="contenedor hero__fila">
+        <div class="hero__texto">
+          <p class="etiqueta">Taller de motos · Rota (Cádiz)</p>
+          <h1>Tu moto, a punto y sin esperas.</h1>
+          <p class="hero__sub">Mantenimiento, reparación y pre-ITV para motos y ciclomotores de 49 cc a gran cilindrada. Presupuesto antes de tocar nada.</p>
+          <div class="hero__acciones">
+            <a href="#contacto" class="boton">Pedir cita</a>
+            <a href="#servicios" class="boton boton--fantasma">Ver servicios</a>
+          </div>
+          <p class="estado-taller" id="estadoTaller" aria-live="polite">Comprobando horario…</p>
+        </div>
+        <div class="hero__imagen" aria-hidden="true">
+          <img src="img/moto.svg" alt="" width="420" height="300">
+        </div>
+      </div>
+    </section>
+
+    <section class="cifras">
+      <div class="contenedor cifras__fila">
+        <div><strong>+12</strong><span>años en Rota</span></div>
+        <div><strong>48 h</strong><span>plazo medio de entrega</span></div>
+        <div><strong>3 meses</strong><span>garantía en reparaciones</span></div>
+        <div><strong>0 €</strong><span>por el presupuesto</span></div>
+      </div>
+    </section>
+
+    <section class="seccion" id="servicios">
+      <div class="contenedor">
+        <p class="etiqueta">Servicios</p>
+        <h2>Lo que hacemos por tu moto</h2>
+        <p class="seccion__intro">Precios orientativos de mano de obra con IVA incluido. Las piezas se presupuestan aparte.</p>
+        <div class="tarjetas" id="listaServicios">
+          <article class="tarjeta">
+            <h3>Revisión y mantenimiento</h3>
+            <p>Revisión según libro del fabricante: niveles, transmisión, luces y puntos de seguridad.</p>
+            <p class="precio">desde 45 €</p>
+          </article>
+          <article class="tarjeta">
+            <h3>Cambio de aceite y filtros</h3>
+            <p>Aceite adecuado a tu motor, filtro de aceite y revisión del filtro de aire.</p>
+            <p class="precio">desde 30 €</p>
+          </article>
+          <article class="tarjeta">
+            <h3>Frenos</h3>
+            <p>Pastillas, discos, latiguillos y purgado de líquido de frenos.</p>
+            <p class="precio">desde 35 €</p>
+          </article>
+          <article class="tarjeta">
+            <h3>Neumáticos</h3>
+            <p>Montaje, equilibrado y revisión de presión. Trabajamos con las principales marcas.</p>
+            <p class="precio">desde 25 €</p>
+          </article>
+          <article class="tarjeta">
+            <h3>Pre-ITV</h3>
+            <p>Revisamos todo lo que mira la ITV para que la pases a la primera.</p>
+            <p class="precio">20 €</p>
+          </article>
+          <article class="tarjeta">
+            <h3>Ciclomotores 49 cc</h3>
+            <p>Puesta a punto, carburación, variador y embrague de ciclomotores y motos de 49 cc.</p>
+            <p class="precio">desde 40 €</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion seccion--clara" id="como-trabajamos">
+      <div class="contenedor">
+        <p class="etiqueta">Cómo trabajamos</p>
+        <h2>Cuatro pasos, sin sorpresas</h2>
+        <ol class="pasos">
+          <li><strong>Pides cita</strong><span>Por teléfono o email. Te damos día y hora.</span></li>
+          <li><strong>Diagnóstico</strong><span>Revisamos la moto y te explicamos qué tiene.</span></li>
+          <li><strong>Presupuesto</strong><span>No empezamos hasta que lo aceptas.</span></li>
+          <li><strong>Entrega</strong><span>Te avisamos cuando está lista, con garantía.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="seccion" id="horario">
+      <div class="contenedor dos-columnas">
+        <div>
+          <p class="etiqueta">Horario</p>
+          <h2>Cuándo estamos</h2>
+          <table class="tabla-horario">
+            <tbody>
+              <tr><th scope="row">Lunes a viernes</th><td>9:00 – 14:00 · 17:00 – 20:30</td></tr>
+              <tr><th scope="row">Sábado</th><td>10:00 – 13:30</td></tr>
+              <tr><th scope="row">Domingo y festivos</th><td>Cerrado</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div>
+          <p class="etiqueta">Dónde</p>
+          <h2>Ubicación</h2>
+          <p>Av. de Ejemplo, 12<br>11520 Rota (Cádiz)</p>
+          <p class="nota">Dirección ficticia: Candor Motos es una empresa inventada para un proyecto de clase.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion seccion--oscura" id="contacto">
+      <div class="contenedor contacto">
+        <div>
+          <p class="etiqueta etiqueta--clara">Pedir cita</p>
+          <h2>¿Hablamos de tu moto?</h2>
+          <p>Llámanos o escríbenos indicando modelo, matrícula y qué le pasa. Te respondemos el mismo día laborable.</p>
+        </div>
+        <div class="contacto__datos">
+          <a class="boton" href="tel:+34600000000">📞 600 000 000</a>
+          <a class="boton boton--fantasma-claro" href="mailto:citas@candormotos.example">✉️ citas@candormotos.example</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie__fila">
+      <p>© <span id="anio">2026</span> Candor Motos · Empresa ficticia · Proyecto de Digitalización 1.º DAM</p>
+      <p class="version">Versión de la web: <span id="version">1.0</span></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+ id |     cliente      | matricula |       modelo        | servicio |      cuando      |   estado   
+----+------------------+-----------+---------------------+----------+------------------+------------
+  3 | Lucía Márquez    | 1234KLM   | Honda PCX 125       | REV      | 09/12/2026 09:00 | confirmada
+  4 | Antonio Ruiz     | C1234BCD  | Derbi Senda 50      | C49      | 09/12/2026 10:30 | pendiente
+  6 | Marta Gil        | 5678JHG   | Yamaha MT-07        | FRE      | 10/12/2026 17:00 | en_taller
+  7 | Javier Domínguez | 9012HBN   | Kymco Agility 125   | ITV      | 11/12/2026 12:00 | lista
+  8 | Rocío Sánchez    | 3456LCV   | Vespa Primavera 125 | ACE      | 12/12/2026 10:00 | pendiente
+(5 rows)
+
+      nombre      | num_citas | total_facturado 
+------------------+-----------+-----------------
+ Lucía Márquez    |         3 |          231.90
+ Marta Gil        |         2 |          118.50
+ Rocío Sánchez    |         2 |           38.00
+ Javier Domínguez |         1 |           20.00
+ Pablo Herrera    |         0 |               0
+ Antonio Ruiz     |         2 |               0
+(6 rows)
+
+    nombre     | telefono  |       localidad       
+---------------+-----------+-----------------------
+ Pablo Herrera | 611222333 | Sanlúcar de Barrameda
+(1 row)
+
+ servicio | veces | importe_medio 
+----------+-------+---------------
+ FRE      |     2 |        118.50
+ ACE      |     2 |         38.00
+ REV      |     2 |         89.90
+ ITV      |     1 |         20.00
+ C49      |     1 |              
+ NEU      |     1 |        142.00
+(6 rows)
+
+   mes   | motos_entregadas | facturado 
+---------+------------------+-----------
+ 2026-05 |                1 |     38.00
+ 2026-06 |                1 |     89.90
+ 2026-10 |                1 |    142.00
+ 2026-11 |                1 |    118.50
+(4 rows)
+
+ id | matricula |   estado   
+----+-----------+------------
+  4 | C1234BCD  | confirmada
+(1 row)
+

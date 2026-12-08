@@ -1,0 +1,17 @@
+{
+  "name": "candor-motos-citas-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reto 07 · API de la aplicación de citas de Candor Motos (Workers + D1)",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:schema": "wrangler d1 execute candor-motos-app --remote --file=sql/schema.sql",
+    "db:seed": "wrangler d1 execute candor-motos-app --remote --file=sql/seed.sql",
+    "db:local": "wrangler d1 execute candor-motos-app --local --file=sql/schema.sql && wrangler d1 execute candor-motos-app --local --file=sql/seed.sql"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

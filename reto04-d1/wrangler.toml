@@ -1,0 +1,13 @@
+# Configuración del Worker del reto 04 con base de datos D1
+name = "candor-motos-citas"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+# Conexión («binding») con la base de datos.
+# 1) Crea la base de datos:  npx wrangler d1 create candor-motos-db
+# 2) Copia aquí el database_id que te devuelve ese comando.
+#    (El id no es una contraseña: sin tu sesión de Cloudflare no da acceso.)
+[[d1_databases]]
+binding = "DB"
+database_name = "candor-motos-db"
+database_id = "PEGA-AQUI-EL-DATABASE-ID"

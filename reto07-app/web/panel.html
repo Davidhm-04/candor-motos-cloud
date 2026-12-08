@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Panel del taller · Candor Motos</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body class="panel-cuerpo">
+  <header class="cabecera">
+    <div class="contenedor cabecera__fila">
+      <a href="index.html" class="logo">
+        <img src="img/logo.svg" alt="" width="40" height="40">
+        <span>Candor<strong>Motos</strong> <small class="logo__sub">· Taller</small></span>
+      </a>
+      <a href="index.html" class="enlace-volver">← Web pública</a>
+    </div>
+  </header>
+
+  <!-- Vista 1: acceso -->
+  <main id="vistaLogin" class="seccion">
+    <div class="contenedor caja-login">
+      <p class="etiqueta">Acceso restringido</p>
+      <h1>Panel del taller</h1>
+      <p>Introduce el token de acceso del taller.</p>
+      <form id="formLogin" class="formulario formulario--compacto">
+        <div class="campo">
+          <label for="token">Token</label>
+          <input id="token" name="token" type="password" autocomplete="current-password" required>
+        </div>
+        <button type="submit" class="boton">Entrar</button>
+      </form>
+      <div id="avisoLogin" aria-live="polite"></div>
+    </div>
+  </main>
+
+  <!-- Vista 2: panel -->
+  <main id="vistaPanel" class="seccion seccion--panel" hidden>
+    <div class="contenedor">
+      <div class="panel-cabecera">
+        <div>
+          <p class="etiqueta">Gestión de citas</p>
+          <h1>Agenda del taller</h1>
+        </div>
+        <button id="salir" class="boton boton--fantasma boton--pequeno" type="button">Cerrar sesión</button>
+      </div>
+
+      <div id="resumen" class="kpis" aria-live="polite"></div>
+
+      <form id="filtros" class="filtros">
+        <div class="campo">
+          <label for="filtroFecha">Día</label>
+          <input type="date" id="filtroFecha" name="fecha">
+        </div>
+        <div class="campo">
+          <label for="filtroEstado">Estado</label>
+          <select id="filtroEstado" name="estado">
+            <option value="">Todos</option>
+            <option value="pendiente">Pendiente</option>
+            <option value="confirmada">Confirmada</option>
+            <option value="en_taller">En el taller</option>
+            <option value="lista">Lista para recoger</option>
+            <option value="entregada">Entregada</option>
+            <option value="cancelada">Cancelada</option>
+          </select>
+        </div>
+        <div class="campo campo--ancho">
+          <label for="filtroTexto">Buscar</label>
+          <input id="filtroTexto" name="q" type="search" placeholder="Cliente, matrícula, teléfono o localizador">
+        </div>
+        <div class="filtros__botones">
+          <button class="boton boton--pequeno" type="submit">Filtrar</button>
+          <button class="boton boton--fantasma boton--pequeno" type="button" id="hoy">Hoy</button>
+          <button class="boton boton--fantasma boton--pequeno" type="button" id="limpiar">Limpiar</button>
+        </div>
+      </form>
+
+      <div id="avisoPanel" aria-live="polite"></div>
+      <p class="nota" id="totalCitas"></p>
+      <div class="tabla-envoltorio">
+        <table class="tabla-citas">
+          <thead>
+            <tr>
+              <th scope="col">Cuándo</th>
+              <th scope="col">Cliente</th>
+              <th scope="col">Moto</th>
+              <th scope="col">Servicio</th>
+              <th scope="col">Avería / notas</th>
+              <th scope="col">Localizador</th>
+              <th scope="col">Estado</th>
+            </tr>
+          </thead>
+          <tbody id="cuerpoTabla"></tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/comun.js"></script>
+  <script src="js/panel.js"></script>
+</body>
+</html>

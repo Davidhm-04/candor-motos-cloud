@@ -1,0 +1,4 @@
+# Configuración del Worker del reto 03 (la lee la herramienta wrangler)
+name = "candor-motos-api"
+main = "src/index.js"
+compatibility_date = "2026-11-01"

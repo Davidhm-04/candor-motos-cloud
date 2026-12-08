@@ -1,0 +1,12 @@
+# Cabeceras de seguridad de Cloudflare Pages para la app (reto 07)
+# CSP: la web solo puede cargar sus propios archivos y llamar a las APIs
+# de Workers (*.workers.dev) y Render (*.onrender.com).
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.onrender.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+/panel.html
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-store

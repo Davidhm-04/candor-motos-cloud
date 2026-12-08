@@ -1,0 +1,17 @@
+# Blueprint de Render (reto 06): describe el servicio para crearlo de un clic.
+# Render lo lee desde la raíz del repositorio de GitHub.
+services:
+  - type: web
+    name: candor-motos-python
+    runtime: python
+    plan: free
+    region: frankfurt
+    rootDir: reto06-render
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --bind 0.0.0.0:$PORT
+    healthCheckPath: /api/salud
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.7"
+      - key: DATABASE_URL
+        sync: false   # Render te la pedirá al crear el servicio: pega la cadena de Neon
