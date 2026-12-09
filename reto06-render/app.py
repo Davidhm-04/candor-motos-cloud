@@ -22,7 +22,7 @@ from datetime import datetime, timezone
 
 from flask import Flask, jsonify, request
 
-VERSION = "1.0.0"  # <- súbela a 1.1.0 en el redespliegue (evidencia de actualización)
+VERSION = "1.1.0"  # <- súbela a 1.1.0 en el redespliegue (evidencia de actualización)
 
 app = Flask(__name__)
 app.json.ensure_ascii = False  # tildes y eñes legibles en el JSON
