@@ -11,14 +11,15 @@ Proyecto de **Digitalización (1.º DAM)**: 7 retos que convierten un proceso re
 
 | Pieza | Servicio | URL |
 |---|---|---|
-| Web corporativa (reto 01) | Cloudflare Pages | `https://________.pages.dev` |
-| API JSON (reto 03) | Cloudflare Workers | `https://candor-motos-api.________.workers.dev` |
-| API de citas con BD (reto 04) | Workers + D1 | `https://candor-motos-citas.________.workers.dev` |
-| Base de datos relacional (reto 05) | Neon (PostgreSQL) | *privada: solo capturas* |
-| API Python (reto 06) | Render | `https://candor-motos-python.onrender.com` |
-| **Aplicación de citas (reto 07)** | Pages + Workers + D1 (+ Render) | `https://________.pages.dev` |
+| Web corporativa (reto 01) | Cloudflare (archivos estáticos) | https://candor-motos.hernandezmorenodavid04.workers.dev |
+| API JSON (reto 03) | Cloudflare Workers | https://candor-motos-api.hernandezmorenodavid04.workers.dev/api/servicios |
+| API de citas con BD (reto 04) | Workers + D1 | https://candor-motos-citas.hernandezmorenodavid04.workers.dev/api/citas |
+| Base de datos relacional (reto 05) | Neon (PostgreSQL) | *privada: evidencias en el cuaderno* |
+| API Python (reto 06) | Render + Neon | https://candor-motos-python.onrender.com/api/salud |
+| **Aplicación de citas (reto 07)** | Cloudflare + Workers + D1 (+ Render) | https://candor-motos-reservas.hernandezmorenodavid04.workers.dev |
+| Panel del taller (reto 07) | Acceso con token | https://candor-motos-reservas.hernandezmorenodavid04.workers.dev/panel.html |
 
-*(Rellena las URL cuando despliegues: los pasos están en [GUIA-DESPLIEGUE.md](GUIA-DESPLIEGUE.md).)*
+📄 **Cuaderno de aprendizaje:** [docs/Cuaderno_de_aprendizaje_Candor_Motos.pdf](docs/Cuaderno_de_aprendizaje_Candor_Motos.pdf)
 
 ## Arquitectura de la aplicación final
 
