@@ -35,7 +35,6 @@ Proyecto de **Digitalización (1.º DAM)**: 7 retos que convierten un proceso re
 proyecto-cloud/
 ├── README.md                  ← este archivo
 ├── GUIA-DESPLIEGUE.md         ← paso a paso de lo que tienes que hacer tú (cuentas, despliegues, capturas)
-├── PREPARACION-PRUEBA.md      ← cambios típicos de la prueba individual, para practicarlos sin IA
 ├── .devcontainer/             ← configuración del entorno de GitHub Codespaces (reto 02)
 ├── render.yaml                ← descripción del servicio de Render (reto 06)
 ├── reto01-pages/web/          ← web estática del taller
