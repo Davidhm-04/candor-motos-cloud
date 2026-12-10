@@ -201,8 +201,8 @@ curl -s https://candor-motos-api.TU-SUBDOMINIO.workers.dev/api/servicios
 - [ ] Todos los enlaces funcionan (pruébalos en una ventana de incógnito).
 - [ ] He hecho las pruebas de cada reto y tengo las capturas.
 - [ ] No hay secretos visibles: busca `postgresql://` y `ADMIN_TOKEN=` en el repositorio y en las capturas.
-- [ ] Sé explicar las piezas (lee `PREPARACION-PRUEBA.md`).
-- [ ] Puedo hacer un cambio sencillo sin IA (practica los 6 ejercicios de `PREPARACION-PRUEBA.md`).
+- [ ] Sé explicar las piezas.
+- [ ] Puedo hacer un cambio sencillo sin IA.
 - [ ] He rellenado en el cuaderno los huecos **amarillos** (URL, capturas e incidencias propias).
 
 ## Si algo falla
